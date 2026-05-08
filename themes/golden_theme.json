@@ -1,0 +1,15 @@
+{
+  "name": "Golden Theme",
+  "description": "Warm golden palette inspired by curtain tones with deep blue typography, roads, and water",
+  "bg": "#F2E2C6",
+  "text": "#1E3555",
+  "gradient_color": "#F2E2C6",
+  "water": "#223A5C",
+  "parks": "#EFE3CD",
+  "road_motorway": "#1E3555",
+  "road_primary": "#2B4466",
+  "road_secondary": "#3F5A7E",
+  "road_tertiary": "#5F7694",
+  "road_residential": "#92A2B8",
+  "road_default": "#5F7694"
+}

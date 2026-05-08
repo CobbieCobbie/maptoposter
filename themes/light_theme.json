@@ -1,0 +1,15 @@
+{
+  "name": "Light Theme",
+  "description": "Print-lifted blend of deep couch blue and warm curtain gold with golden water for a balanced interior-inspired map",
+  "bg": "#F5F1E8",
+  "text": "#1E3555",
+  "gradient_color": "#F5F1E8",
+  "water": "#5A7B9A",
+  "parks": "#E6E2D4",
+  "road_motorway": "#BD964D",
+  "road_primary": "#2B4466",
+  "road_secondary": "#3F5A7E",
+  "road_tertiary": "#5F7694",
+  "road_residential": "#92A2B8",
+  "road_default": "#5F7694"
+}

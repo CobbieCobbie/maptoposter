@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>How I pick my theme for MapToPoster</title>
+            <style>
+/* From extension vscode.github */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+.vscode-dark img[src$=\#gh-light-mode-only],
+.vscode-light img[src$=\#gh-dark-mode-only],
+.vscode-high-contrast:not(.vscode-high-contrast-light) img[src$=\#gh-light-mode-only],
+.vscode-high-contrast-light img[src$=\#gh-dark-mode-only] {
+	display: none;
+}
+
+</style>
+            
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/highlight.css">
+<style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        </style>
+        <style>
+.task-list-item {
+    list-style-type: none;
+}
+
+.task-list-item-checkbox {
+    margin-left: -20px;
+    vertical-align: middle;
+    pointer-events: none;
+}
+</style>
+<style>
+:root {
+  --color-note: #0969da;
+  --color-tip: #1a7f37;
+  --color-warning: #9a6700;
+  --color-severe: #bc4c00;
+  --color-caution: #d1242f;
+  --color-important: #8250df;
+}
+
+</style>
+<style>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-note: #2f81f7;
+    --color-tip: #3fb950;
+    --color-warning: #d29922;
+    --color-severe: #db6d28;
+    --color-caution: #f85149;
+    --color-important: #a371f7;
+  }
+}
+
+</style>
+<style>
+.markdown-alert {
+  padding: 0.5rem 1rem;
+  margin-bottom: 16px;
+  color: inherit;
+  border-left: .25em solid #888;
+}
+
+.markdown-alert>:first-child {
+  margin-top: 0
+}
+
+.markdown-alert>:last-child {
+  margin-bottom: 0
+}
+
+.markdown-alert .markdown-alert-title {
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+  line-height: 1
+}
+
+.markdown-alert .markdown-alert-title .octicon {
+  margin-right: 0.5rem;
+  display: inline-block;
+  overflow: visible !important;
+  vertical-align: text-bottom;
+  fill: currentColor;
+}
+
+.markdown-alert.markdown-alert-note {
+  border-left-color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-note .markdown-alert-title {
+  color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-important {
+  border-left-color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-important .markdown-alert-title {
+  color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-warning {
+  border-left-color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-warning .markdown-alert-title {
+  color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-tip {
+  border-left-color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-tip .markdown-alert-title {
+  color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-caution {
+  border-left-color: var(--color-caution);
+}
+
+.markdown-alert.markdown-alert-caution .markdown-alert-title {
+  color: var(--color-caution);
+}
+
+</style>
+        
+        </head>
+        <body class="vscode-body vscode-light">
+            <h1 id="how-i-pick-my-theme-for-maptoposter">How I pick my theme for MapToPoster</h1>
+<h2 id="choice-of-couch-and-curtain-color-derived-by-an-image">Choice of couch and curtain color, derived by an image</h2>
+<ul>
+<li>Three couch values:</li>
+</ul>
+<blockquote>
+<p>#193B68 #0F2648 #0D1D34</p>
+</blockquote>
+<ul>
+<li>Three curtain values:</li>
+</ul>
+<blockquote>
+<p>#DBAD57 #775B2C #DBA94A</p>
+</blockquote>
+<p>Find the best value for a print, according to an LLM:</p>
+<p>Couch (print-lifted): #1E3555
+Curtain (print-lifted): #BD964D</p>
+<hr>
+<h2 id="process--themes-created">Process &amp; Themes Created</h2>
+<h3 id="step-1-color-averaging--print-lifting">Step 1: Color Averaging &amp; Print-Lifting</h3>
+<ul>
+<li>Computed channel-wise averages of three couch samples → #122A4C</li>
+<li>Computed channel-wise averages of three curtain samples → #BA9044</li>
+<li>Applied 5% print-lift (toward white) to compensate for CMYK darkening:
+<ul>
+<li><strong>Couch final: #1E3555</strong></li>
+<li><strong>Curtain final: #BD964D</strong></li>
+</ul>
+</li>
+</ul>
+<h3 id="step-2-theme-development">Step 2: Theme Development</h3>
+<p>Created three distinct themes based on couch/curtain palette:</p>
+<h4 id="light_themejson-originally-my_themejson"><strong>light_theme.json</strong> (originally my_theme.json)</h4>
+<ul>
+<li>Background: Warm cream (#F5F1E8)</li>
+<li>Text: Deep couch blue (#1E3555)</li>
+<li>Water: Lighter couch blue (#5A7B9A)</li>
+<li>Roads: Blue hierarchy from motorway (#BD964D) to residential</li>
+<li>Suits: Light, airy prints with good contrast</li>
+</ul>
+<h4 id="golden_themejson"><strong>golden_theme.json</strong></h4>
+<ul>
+<li>Background: Golden cream (#F2E2C6)</li>
+<li>Text: Deep couch blue (#1E3555)</li>
+<li>Water: Dark blue (#223A5C)</li>
+<li>Roads: Dark blue hierarchy (motorway #1E3555 to residential #92A2B8)</li>
+<li>Parks: Slightly darker cream (#EFE3CD)</li>
+<li>Suits: Warm, inviting aesthetic with blue accents</li>
+</ul>
+<h4 id="my_dark_themejson-high-contrast"><strong>my_dark_theme.json</strong> (High Contrast)</h4>
+<ul>
+<li>Background: Very dark blue (#091221)</li>
+<li>Text: Bright gold (#FFDFA0)</li>
+<li>Water: Near black (#050C18)</li>
+<li>Parks: Deep blue (#0D1A2E)</li>
+<li>Roads: Bold gold hierarchy (motorway #FFD166 to residential #A77232)</li>
+<li>Suits: Gallery/exhibition display, night viewing</li>
+</ul>
+<h3 id="step-3-theme-testing--poster-generation">Step 3: Theme Testing &amp; Poster Generation</h3>
+<h4 id="exploratory-renders-all-three-themes-tested-with-high-res">Exploratory renders (all three themes tested with high res)</h4>
+<pre><code class="language-bash">python create_map_poster.py --city Tirana --country Albania -t my_theme -W 2480 -H 3508
+python create_map_poster.py --city Tirana --country Albania -t my_dark_theme -W 2480 -H 3508
+python create_map_poster.py --city Tirana --country Albania -t golden_theme -W 2480 -H 3508
+python create_map_poster.py --city Tirana --country Albania -t light_theme -W 2480 -H 3508
+</code></pre>
+<ul>
+<li>Note: Width/height values capped at 20 inches by code limit at the time</li>
+</ul>
+<h4 id="test-1-initial-2020-inch-render">Test 1: Initial 20×20 inch render</h4>
+<pre><code class="language-bash">python create_map_poster.py --city Tirana --country Albania -t light_theme -W 20 -H 20
+</code></pre>
+<ul>
+<li>Result: 6,030 × 6,030 pixels</li>
+<li>DPI: ~255 (excellent for print)</li>
+<li>Square format matches 60×60cm canvas perfectly</li>
+</ul>
+<h4 id="test-2-upscaled-2525-inch-render-after-removing-code-limit">Test 2: Upscaled 25×25 inch render (after removing code limit)</h4>
+<pre><code class="language-bash">python create_map_poster.py --city Tirana --country Albania -t light_theme -W 25 -H 25
+</code></pre>
+<ul>
+<li>Result: 7,530 × 7,530 pixels</li>
+<li>DPI: ~301 (professional gold standard)</li>
+<li><strong>Recommended for 60×60cm print</strong></li>
+</ul>
+<h3 id="step-4-code-modification">Step 4: Code Modification</h3>
+<ul>
+<li>Removed hard-coded 20-inch maximum limit in <code>create_map_poster.py</code> (lines 978-987)</li>
+<li>Now supports dimensions up to 25+ inches for high-resolution prints</li>
+</ul>
+<hr>
+<h2 id="final-recommendation-for-6060cm-leinwand-print">Final Recommendation for 60×60cm Leinwand Print</h2>
+<p><strong>Use 25×25 inch render with light_theme:</strong></p>
+<ul>
+<li>7,530 × 7,530 pixels</li>
+<li>301 DPI (perfect print quality)</li>
+<li>Square format (1:1) fills canvas entirely</li>
+<li>Golden background + blue roads + matching water = cohesive interior design</li>
+<li>Print-lifted colors ensure accurate reproduction</li>
+</ul>
+<p><strong>Command:</strong></p>
+<pre><code class="language-bash">python create_map_poster.py --city Tirana --country Albania -t light_theme -W 25 -H 25
+</code></pre>
+<p><strong>File:</strong> <code>posters/tirana_light_theme_20260508_142655.png</code></p>
+
+            
+            
+        </body>
+        </html>

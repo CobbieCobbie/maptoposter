@@ -1,0 +1,15 @@
+{
+  "name": "My Dark Theme",
+  "description": "Dark inverse of couch-curtain palette with deep blue background and golden roads",
+  "bg": "#091221",
+  "text": "#FFDFA0",
+  "gradient_color": "#091221",
+  "water": "#050C18",
+  "parks": "#0D1A2E",
+  "road_motorway": "#FFD166",
+  "road_primary": "#F0BE5A",
+  "road_secondary": "#E0AA4B",
+  "road_tertiary": "#C98D3E",
+  "road_residential": "#A77232",
+  "road_default": "#C98D3E"
+}
